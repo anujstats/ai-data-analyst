@@ -1,0 +1,4 @@
+venv/
+.env
+charts/
+__pycache__/
